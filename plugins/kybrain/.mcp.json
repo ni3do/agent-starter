@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kybrain": {
+      "type": "http",
+      "url": "https://kybrain.kyburz.dev/mcp",
+      "oauth": {
+        "clientId": "kybrain-claude-code",
+        "callbackPort": 8765,
+        "authServerMetadataUrl": "https://login.kyburz.dev/application/o/kybrain-claude-code/.well-known/openid-configuration"
+      }
+    }
+  }
+}

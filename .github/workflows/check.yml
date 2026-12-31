@@ -1,0 +1,17 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/check.sh
+      - run: scripts/zip-skills.sh
+      # Only for the original, which others can read. Your own copy may be personal.
+      - if: github.repository == 'ni3do/agent-starter'
+        run: "! grep -rniE 'jarvis|k-lab|/opt/data|flow_token|samson|carmen' README.md plugins .claude-plugin"

@@ -1,0 +1,16 @@
+{
+  "name": "marketplace",
+  "owner": { "name": "YOUR NAME" },
+  "plugins": [
+    {
+      "name": "basics",
+      "source": "./plugins/basics",
+      "description": "Base skills for your AI agent: saves your work, remembers, checks facts and asks first."
+    },
+    {
+      "name": "kybrain",
+      "source": "./plugins/kybrain",
+      "description": "Connects your agent to Kybrain, a private notes app. You need an account from Simon."
+    }
+  ]
+}
