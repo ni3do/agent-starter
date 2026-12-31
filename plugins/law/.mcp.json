@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opencaselaw": {
+      "type": "http",
+      "url": "https://mcp.opencaselaw.ch"
+    }
+  }
+}

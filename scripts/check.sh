@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Check every skill. Run before opening a pull request.
 set -uo pipefail
+shopt -s nullglob
 cd "$(dirname "$0")/.."
 fail=0
 err() { echo "FAIL $*"; fail=1; }
@@ -18,7 +19,9 @@ done
 # With a fixed version, Claude Code never sees later changes.
 grep -rn '"version"' --include=plugin.json . && err "remove the version above"
 python3 -m json.tool .claude-plugin/marketplace.json >/dev/null || err "marketplace.json is not valid JSON"
-[ ! -d plugins/kybrain ] || python3 -m json.tool plugins/kybrain/.mcp.json >/dev/null || err "kybrain .mcp.json is not valid JSON"
-[ ! -e plugins/kybrain/plugin.json ] || err "plugins/kybrain/plugin.json makes Codex ignore .mcp.json"
+for m in plugins/*/.mcp.json; do
+  python3 -m json.tool "$m" >/dev/null || err "$m is not valid JSON"
+  [ ! -e "$(dirname "$m")/plugin.json" ] || err "$(dirname "$m")/plugin.json makes Codex ignore .mcp.json"
+done
 [ "$fail" = 0 ] && echo "OK: $(ls -d plugins/*/skills/*/ | wc -l) skills"
 exit "$fail"

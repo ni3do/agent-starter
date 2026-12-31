@@ -13,7 +13,7 @@ Set me up with my own copy of https://github.com/ni3do/agent-starter, step by st
    If no, download it to a folder called marketplace in my home folder, remove its .git folder and start a fresh history.
 3. Put my name in .claude-plugin/marketplace.json.
 4. Connect it to this app as described in plugins/basics/skills/my-skills/references/marketplace.md.
-5. Ask whether I want you to build apps, scripts or data analyses for me. If yes, connect the engineering plugin the same way.
+5. Ask whether I want you to build apps, scripts or data analyses for me. If yes, connect the engineering plugin the same way. Ask the same about Swiss legal research and the law plugin, and follow its README.
 6. Tell me to restart, and to say afterwards: "Set me up with start-here."
 ```
 
@@ -23,6 +23,7 @@ Set me up with my own copy of https://github.com/ni3do/agent-starter, step by st
 
 - **basics:** saves your work, remembers, looks things up, explains and fixes.
 - **engineering**, optional: builds small apps, scripts and analyses, and proves that they work. Say **"Build me ..."**.
+- **[law](plugins/law)**, optional: researches Swiss law and checks every citation. Keep real cases out of it.
 - **kybrain**, optional: see below.
 
 Friends of Simon with an account can also connect [kybrain](plugins/kybrain), a shared place for notes. Everyone else can delete that folder.
