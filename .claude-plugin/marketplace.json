@@ -1,11 +1,18 @@
 {
   "name": "marketplace",
-  "owner": { "name": "YOUR NAME" },
+  "owner": {
+    "name": "YOUR NAME"
+  },
   "plugins": [
     {
       "name": "basics",
       "source": "./plugins/basics",
       "description": "Base skills for your AI agent: saves your work, remembers, checks facts and asks first."
+    },
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Builds small apps, scripts and analyses for you, and checks that they really work."
     },
     {
       "name": "kybrain",

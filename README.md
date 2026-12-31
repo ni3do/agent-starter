@@ -13,10 +13,17 @@ Set me up with my own copy of https://github.com/ni3do/agent-starter, step by st
    If no, download it to a folder called marketplace in my home folder, remove its .git folder and start a fresh history.
 3. Put my name in .claude-plugin/marketplace.json.
 4. Connect it to this app as described in plugins/basics/skills/my-skills/references/marketplace.md.
-5. Tell me to restart, and to say afterwards: "Set me up with start-here."
+5. Ask whether I want you to build apps, scripts or data analyses for me. If yes, connect the engineering plugin the same way.
+6. Tell me to restart, and to say afterwards: "Set me up with start-here."
 ```
 
 **No agent on your computer?** Download the skills you want as zip files from the [latest release](https://github.com/ni3do/agent-starter/releases/latest) and upload them. In ChatGPT: Plugins, Skills, Add, Upload from your computer. In the Claude app: Customize, Skills. Start with `research`, `show-me` and `memory`. To make your own, ask: **"Make a skill out of how we did this."**
+
+## What is inside
+
+- **basics:** saves your work, remembers, looks things up, explains and fixes.
+- **engineering**, optional: builds small apps, scripts and analyses, and proves that they work. Say **"Build me ..."**.
+- **kybrain**, optional: see below.
 
 Friends of Simon with an account can also connect [kybrain](plugins/kybrain), a shared place for notes. Everyone else can delete that folder.
 
@@ -51,4 +58,4 @@ Your work stays on your computer unless you agree to a private online copy.
 
 ## Good to know
 
-A skill is a short text file your agent reads when it needs it. Read any of them in [plugins/basics/skills](plugins/basics/skills). Some ideas come from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack), rewritten in our own words.
+A skill is a short text file your agent reads when it needs it. Read any of them in [plugins](plugins). Some ideas come from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack), rewritten in our own words.
