@@ -15,6 +15,11 @@
       "description": "Builds small apps, scripts and analyses for you, and checks that they really work."
     },
     {
+      "name": "law",
+      "source": "./plugins/law",
+      "description": "Researches Swiss law in the original sources and checks every citation."
+    },
+    {
       "name": "kybrain",
       "source": "./plugins/kybrain",
       "description": "Connects your agent to Kybrain, a private notes app. You need an account from Simon."
