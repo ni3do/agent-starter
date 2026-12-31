@@ -26,6 +26,8 @@ description: Use when writing the weekly report.
 - **Claude Code:** `claude plugin marketplace add <full path of marketplace>`, then `claude plugin install basics@marketplace`. Changes count from the next session.
 - **Codex and the ChatGPT desktop app:** `codex plugin marketplace add <full path of marketplace>`, then `codex plugin add basics@marketplace`. After a change, run the second command again and restart the app.
 
+Other plugins, such as `engineering`, connect the same way with their own name.
+
 Do not add a `version` to `plugin.json`: a forgotten version number hides changes.
 
 ## A new plugin
