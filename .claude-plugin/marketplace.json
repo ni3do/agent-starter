@@ -22,7 +22,7 @@
     {
       "name": "kybrain",
       "source": "./plugins/kybrain",
-      "description": "Connects your agent to Kybrain, a private notes app. You need an account from Simon."
+      "description": "Connects your agent to Kybrain, a private notes app, and keeps your notes filed and linked. You need an account from Simon."
     }
   ]
 }
